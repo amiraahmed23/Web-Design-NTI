@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.head {
+    text-align: left;
+    color: black;
+    font-weight: bold;
+    display: inline-block;
+    margin: 0;
+}
+.contain {
+    width: 80%;
+    margin: 0 auto;
+    max-width: 1500px;
+}
+header {
+    position: relative;
+    background-image: url(../images/high-angle-view-houses-snowy-mountain-landscape.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 25rem;
+    background-repeat: no-repeat;
+    padding: 1rem 0;
+    backdrop-filter: blur(10px);
+}
+nav {
+    display: inline-block;
+    float: right;
+}
+ul {
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+    margin-left: 1.5rem;
+    list-style: none;
+}
+li {
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+    margin-left: 1.5rem;
+    list-style: none;
+}
+a {
+    display: inline-block;
+    color: black;
+    text-decoration: none;
+}
+.main-content{
+    width: 100%;
+    min-height: calc(100vh - 56rem);
+    background-color: rgb(255, 255, 255);
+    }
+.icon {
+    color: black;
+    margin: 0 0.5rem;
+    text-align: center;
+    display: inline-block;
+    margin-top: 20rem;
+    margin-right: 2rem;
+}
+.iconcontainer {
+    justify-content: center;
+    align-items: center;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    padding: 20px 0;
+    display: flex;
+    height: 15rem;
+}
+.email {
+    padding: 20px;
+    min-width: 200px;
+}
+.div1{/*card*/
+width: 30rem;
+height: 45rem;
+margin-left: 1rem;
+margin-top: 1rem;
+ text-align: center;
+overflow: hidden;
+border-radius: 1rem;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+.dii3{/*card2*/
+ width: 65%;
+height: 20rem;
+ margin-left: 1rem;
+ margin-top: 1rem;
+text-align: center;
+ overflow: hidden;
+ border-radius: 1rem;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .dii2{/*med-card*/
+        width: 30rem;
+        height: 30rem;
+        margin-left: 1rem;
+        margin-top: 1rem;
+        text-align: center;
+        overflow: hidden;
+        border-radius: 1rem;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+.smalldiv{/*mincard*/
+        width: 28rem;
+        height: 14rem;
+        margin: 1.5rem;
+        text-align: center;
+        overflow: hidden;
+        border-radius: 1rem;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .img2{/*sml card*/
+        width: 100%;
+        height: 7rem;
+        margin-top: 0.3rem;
+        margin-bottom: 0.2rem;
+        background-color: #003247;
+    }
+.div1-img {/*card-image*/
+width: 100%;
+height: auto;
+      }
+.smallimg{/*mincardimg*/
+float: left;
+width: 50%;
+height: 100%;
+     } 
+     .div3{/*lastcard*/
+        
+        width: 30rem;
+        height: 20rem;
+        margin: 1.5rem;
+        text-align: center;
+        overflow: hidden;
+        border-radius: 1rem;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+     }
+      
+.heading{/*title*/
+margin-top: 1rem;
+font-size: 1.3rem;
+color: #333;
+      }
+.small2 {/*mintitle*/
+        margin-top: 1rem;
+        font-size: 1.1rem;
+        color: #333;
+      }
+      
+.pr {/*text*/
+font-size: 1.4rem;
+color: #666;
+padding: 1rem;
+      }
+      .pr2 {/*min-text*/
+        font-size: 1.2rem;
+        color: #666;
+        padding: 1rem;
+      }
+      section{
+        margin: 1rem;
+        float: right;
+        height: 116rem;
+        width: 30%;
+        background-color: #ffffff;
+        border-left: solid 0.2px rgb(199, 190, 190);
+        /* border-top: solid 0.2px rgb(199, 190, 190); */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1)
+      }
+      .about{
+        color: #003247;
+        font-size: 1.2rem;
+        padding: 1rem 0 3rem 1rem;
+      }
+      hr{
+        color: #635f5f;
+        width: 100%;
+      }
+     .fa{/*fa-brands*/
+       font-size: 3rem;
+       padding: 2rem;
+     }
+     .dii{/*pick*/
+        width: 100%;
+        height: 20rem;
+        margin-top: 0.3rem;
+        margin-bottom: 0.2rem;
+        background-color: #003247;
+     }
+    .sectionl{/*section2*/
+        margin: 1rem;
+        float: right;
+        height: 104rem;
+        width: 30%;
+        background-color: #ffffff;
+        border-left: solid 0.2px rgb(199, 190, 190);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1)
+    }
